@@ -52,7 +52,7 @@
 Как создать свои собственные скрипты автоматизации на lua - от lyger    
 
 • Ещё о скриптах на lua  
-Additional tips for writing automation scripts
+Пара советов для написания собественных скриптов
 
 • Видеоуроки  
-A few videos with real-time typesetting
+Оформляем в реальном времени (иногда  с пояснениями)
