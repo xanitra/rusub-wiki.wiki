@@ -1,57 +1,58 @@
 # Оформление в Aegisub  
-• Introduction  
-About this guide and typesetting in general 
+• Вступление  
+Об этом гайде и тайпсете в принципе
 
-• Creating Styles  
-Styles Manager / Styles Editor 
+• Создание стилей   
+Менеджер стилей / Редактор стиля  
+(Styles Manager / Styles Editor)
 
-• Typesetting Basics  
-\an \pos \fs \bord \shad \fscx \fscy \fsp \blur \be \fad \c + timing 
+• Основы оформления  
+\an \pos \fs \bord \shad \fscx \fscy \fsp \blur \be \fad \c + тайминг
 
 • Aligning Signs  
-\frx \fry \frz \org \fax \fay 
+\frx \fry \frz \org \fax \fay
 
 • Positioning Signs  
-Yeah, what it says ^ 
+Ага, именно так ^
 
 • Moving Signs  
-\move and stuff 
+\move and stuff
 
-• Layers  
-How to create & use multiple layers 
+• Слои  
+Как создавать и использовать несколько слоёв
 
-• Advanced Typesetting  
-\clip \t & drawing/masking 
+• Оформление для продолжающих  
+\clip \t и рисование/создание масок
 
 • Creating Gradients  
-Some laggy magic and stuff. 
+Some laggy magic and stuff.
 
-• Motion Tracking with Mocha  
-Tracking position, scaling and rotation with mocha 
+• Захват движений с помощью Mocha  
+Координаты, масштаб, поворот
 
-• Fonts  
-What to use when etc. 
+• Шрифты  
+Что? Где? Когда?
 
-• Blending In  
-How to make signs look like they belong there 
+• Интеграция  
+Как сделать так, чтобы надписи сидели, словно влитые
 
 • Using ASSDraw  
-How to get this tricky thing called ASSDraw to work right 
+How to get this tricky thing called ASSDraw to work right
 
-• Examples  
-Examples of doing it wrong and right 
+• Примеры  
+Как надо и как не надо делать
 
 • Typesetting Faster  
-How to increase your speed with TS-heavy scripts 
+How to increase your speed with TS-heavy scripts
 
-• Scripts  
-Some useful scripts for Aegisub 
+• Скрипты  
+Немного полезных скриптов для Aegisub
 
 • Writing Automation Scripts  
-How to write your own automation scripts in lua - by lyger 
+How to write your own automation scripts in lua - by lyger
 
 • More Lua Scripting  
-Additional tips for writing automation scripts 
+Additional tips for writing automation scripts
 
 • Video Tutorials  
-A few videos with real-time typesetting 
+A few videos with real-time typesetting
