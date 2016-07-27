@@ -54,5 +54,5 @@
 • Ещё о скриптах на lua  
 Additional tips for writing automation scripts
 
-• Video Tutorials  
+• Видеоуроки  
 A few videos with real-time typesetting
