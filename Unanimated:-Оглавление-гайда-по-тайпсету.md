@@ -1,6 +1,6 @@
 # Оформление в Aegisub  
 
-[Оригинал](http://unanimated.xtreemhost.com/ts/)
+[[Оригинал]](http://unanimated.xtreemhost.com/ts/)
 
 1. Вступление  
 Об этом гайде и тайпсете в принципе
