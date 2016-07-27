@@ -12,10 +12,10 @@
 • Ориентационные теги  
 \frx \fry \frz \org \fax \fay
 
-• Positioning Signs  
+• Позиционирование  
 Ага, именно так ^
 
-• Moving Signs  
+• Теги движения  
 \move and stuff
 
 • Слои  
@@ -24,8 +24,8 @@
 • Оформление для продолжающих  
 \clip \t и рисование/создание масок
 
-• Creating Gradients  
-Some laggy magic and stuff.
+• Создание градиентов  
+Немного тормозной магии и прочей фигни
 
 • Захват движений с помощью Mocha  
 Координаты, масштаб, поворот
@@ -36,22 +36,22 @@ Some laggy magic and stuff.
 • Интеграция  
 Как сделать так, чтобы надписи сидели, словно влитые
 
-• Using ASSDraw  
-How to get this tricky thing called ASSDraw to work right
+• ASSDraw  
+О том, как же заставить работать эту хитроумную штуковину  
 
 • Примеры  
 Как надо и как не надо делать
 
-• Typesetting Faster  
-How to increase your speed with TS-heavy scripts
+• Учимся оформлять быстрее  
+Как тайпить быстрее с помощью скриптов  
 
 • Скрипты  
 Немного полезных скриптов для Aegisub
 
-• Writing Automation Scripts  
-How to write your own automation scripts in lua - by lyger
+• Пишем скрипты автоматизации  
+Как создать свои собственные скрипты автоматизации на lua - от lyger    
 
-• More Lua Scripting  
+• Ещё о скриптах на lua  
 Additional tips for writing automation scripts
 
 • Video Tutorials  
