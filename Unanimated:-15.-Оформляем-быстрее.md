@@ -1,6 +1,6 @@
 # Оформляем быстрее
 
-[[Оригинал]](http://unanimated.xtreemhost.com/ts/ts-fast.htm)
+[{Оригинал}](http://unanimated.xtreemhost.com/ts/ts-fast.htm)
 
 Здесь я дам вам пару советов, которые помогут вам работать быстрее над сериалами с кучей надписей. [Сериалы от SHAFT, Acchi Kocchi и т.д.]
 
