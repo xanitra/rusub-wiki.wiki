@@ -17,8 +17,8 @@ This can be used for typesetting signs frame by frame by hand.
 Many signs start/end at a keyframe so you can use the audio track for those, for others you'll need this method.
 
 When you've timed your signs, you can begin typesetting. You already know how to create styles, so you'll make one.  
-If you need to override anything, you'll use a few tags like \fs \bord \shad etc. You should know all the basic tags and what they do [from here](./Теги-ASS).  
-Border is probably what you'll be changing the most often, maybe the shadow and font size, so you should remember \bord \shad \fs at least.  
+If you need to override anything, you'll use a few tags like `\fs` `\bord` `\shad` etc. You should know all the basic tags and what they do [from here](./Теги-ASS).  
+Border is probably what you'll be changing the most often, maybe the shadow and font size, so you should remember `\bord` `\shad` `\fs` at least.  
 You may also switch between regular and bold quite a bit, but bold/italics have buttons above the typing area so no need to type those.
 
 
@@ -27,7 +27,7 @@ Let's begin. Here's a simple typeset…
 ![](http://unanimated.github.io/ts/chihafuru.jpg)
 
 This is something that will appear in every episode so you want to set as much as possible in the style.  
-The only tags I add here is \fad and \blur. The font, colors and border are set in the style.
+The only tags I add here is `\fad` and `\blur`. The font, colors and border are set in the style.
 
 Don't make the mistake of using the default (or any extreme) values!
 
@@ -43,14 +43,14 @@ Now about that fade...
 Use arrow keys to go frame by frame and find the place where the fade of the jp sign ends. ^ Check the numbers here.  
 They refer to the currently visible frame, in relation to the start/end time of the line you have selected.
 So this frame is 898ms after the start of your sign and 4102ms before the end of it. If this is where the fade in ends, you need about 900ms fade in.  
-No need to be too precise, one frame is about 40ms, so 10ms more or less won't make a difference. You will then have \fad(900,0).  
+No need to be too precise, one frame is about 40ms, so 10ms more or less won't make a difference. You will then have `\fad(900,0)`.  
 If there's lead out too, you do the same but use the second number.  
 * 2015 Note: [Apply fade](http://unanimated.github.io/ts/apply_fade.lua) makes it much easier.*
 
 ![](http://unanimated.github.io/ts/chihatitle.jpg)
 
-Another example of a title. This one uses \blur10 (for the border). Be aware that using this much blur may cause lag, so only use it on simple static signs.  
-*2015 Note: That was 2011. \blur10 shouldn't be a problem anymore.* 
+Another example of a title. This one uses `\blur10` (for the border). Be aware that using this much blur may cause lag, so only use it on simple static signs.  
+*2015 Note: That was 2011. `\blur10` shouldn't be a problem anymore.* 
 Notice the positioning, too. The top of the typesets is aligned with the top of the japanese sign.  
 Don't just throw the signs somewhere randomly, try to align them with something. Also for episode titles and such, try to keep the same positioning in following episodes.
 
@@ -58,31 +58,31 @@ Don't just throw the signs somewhere randomly, try to align them with something.
 A few notes on using blur.  
 It works differently depending on the borders and shadows you're using.
 
-This is text with no border, no shadow, no blur... \bord0\shad0\blur0: 
+This is text with no border, no shadow, no blur... `\bord0\shad0\blur0`: 
 
 ![](http://unanimated.github.io/ts/blur01.jpg)
 
-No border, no shadow, with blur... \bord0\shad0\blur2: 
+No border, no shadow, with blur... `\bord0\shad0\blur2`: 
 
 ![](http://unanimated.github.io/ts/blur02.jpg)
 
-Border, no shadow, blur... \bord4\shad0\blur2: 
+Border, no shadow, blur... `\bord4\shad0\blur2`: 
 
 ![](http://unanimated.github.io/ts/blur03.jpg)
 
 You see it will only blur the outline, not the body.
 
-Border, shadow, no blur... \bord4\shad4\blur0: 
+Border, shadow, no blur... `\bord4\shad4\blur0`: 
 
 ![](http://unanimated.github.io/ts/blur04.jpg)
 
-Border, shadow, blur... \bord4\shad4\blur2: 
+Border, shadow, blur... `\bord4\shad4\blur2`: 
 
 ![](http://unanimated.github.io/ts/blur05.jpg)
 
 This blurs both the border and shadow, but not the body.
 
-No border, shadow, blur... \bord0\shad4\blur2: 
+No border, shadow, blur... `\bord0\shad4\blur2`: 
 
 ![](http://unanimated.github.io/ts/blur06.jpg)
 
@@ -101,7 +101,7 @@ It would look like this:
 "Test" is regular mode, "Blur" is 2 layers with the body blurred.  
 Again, more on that in the "Layers" section.
 
-Note: This works the same with 'blur edges' - \be.  
+Note: This works the same with 'blur edges' - `\be`.  
 Experiment to find out the difference between one and the other (shows more with higher values).
 
 
@@ -112,9 +112,9 @@ Signs without blur look like shit, so never forget to use it.
 What I do before I start is to use a script to add blur to all signs. Check the [scripts section](./Unanimated:-16.-Скрипты).
 That way you start with blur already present on all signs. 0.5-0.6 will work most of the time. You'll change it to higher when needed.
 
-NOTE 1: Do not use \blur.5 instead of \blur0.5  
-NOTE 2: \blur0.3 does nothing visible. \blur0.4 blurs VERY LITTLE and is only applicable for really sharp video.  
-Don't swarm the script with \blur0.3 when you can see it's not doing anything. ALWAYS check signs at 100% zoom. Use your damn eyes.
+NOTE 1: Do not use `\blur.5` instead of `\blur0.5`  
+NOTE 2: `\blur0.3` does nothing visible. `\blur0.4` blurs VERY LITTLE and is only applicable for really sharp video.  
+Don't swarm the script with `\blur0.3` when you can see it's not doing anything. ALWAYS check signs at 100% zoom. Use your damn eyes.
 
 
 Here you can see 3 modes of using blur:
@@ -134,7 +134,7 @@ When I separate the layers, it looks like this:
 This is one of the most important things to learn about typesetting, so make sure you get this right.  
 The middle part doesn't work because the blurred edges of the top layer create partial transparency,  
 so you can partly see the sharp edges of the font body of the bottom layer.  
-Same thing happens when you use \1a&HFF& on the bottom layer, so DON'T do that either.  
+Same thing happens when you use `\1a&HFF&` on the bottom layer, so DON'T do that either.  
 The "Layers" section of this guide explains it in detail. 
 
 **Sort the script by time!**  
@@ -156,7 +156,7 @@ Back to the basics...
 ![](http://unanimated.github.io/ts/hor-title.jpg)
 
 Here's another title. Very simple but beginners will often fail. This one has a shadow but does not have a border.  
-Beginners will often use a border because there's something black around there and who would bother to look carefully... border is first so... bam! Well, nope. If your style has border, use \bord0 to kill it.  
+Beginners will often use a border because there's something black around there and who would bother to look carefully... border is first so... bam! Well, nope. If your style has border, use `\bord0` to kill it.  
 Align your typeset properly. It would be dumb if it was clearly closer to one side. Don't put it under the sign here because it might overlap with main dialogue.  
 Other things to pay attention to: the shadow in this case is not transparent at all; get the shadow distance close enough to the original;  
 try to match the thickness of the letters; and for god's sake don't use a sans serif font like Arial for this. 
@@ -209,8 +209,8 @@ Here's something more interesting. In case it wasn't clear, the smaller circles 
 So what you need is letters **and** circles. The easiest way to make circles is to use a font with symbols, like wingdings. Find out which letter is a circle and use that.  
 *2015 Note: Please no. Use vector drawings. [Masquerade](http://unanimated.github.io/ts/masquerade.lua) makes circles and other shapes really easy to use.*  
 Then find a font that has round edges and isn't too thick. Mine was actually too thin but i solved it by adding some outline in the same color as the primary - white.  
-It was also narrow so i used something like \fscx120. All of this can be set in the style so no tags needed.
-To get the letters exactly in the middle of the circles, i used \an5 - align to center. That way you can use the same \pos coordinates for both the circle and letters and you know it's right in the center.  
+It was also narrow so i used something like `\fscx120`. All of this can be set in the style so no tags needed.
+To get the letters exactly in the middle of the circles, i used `\an5` - align to center. That way you can use the same `\pos` coordinates for both the circle and letters and you know it's right in the center.  
 Now you just need to find the right place to put the circles. Make sure the vertical coordinate is the same for all of them, and that the spaces between them are always the same.  
 The only thing left is to get the right color for each circle. Tools for colors are above the typing area, use the eyedropper tool to get the exact ones you need.  
 Speaking of which - always match the colors exactly, not just approximately.
@@ -246,15 +246,15 @@ Sometimes you have a bit more to typeset than one line.
 Here you need a simple sans serif font. I used this one not because it was the best but because I was already using it in the episode and it was good enough.  
 *2015 Note: It should be at least bold/thicker, and the colour is wrong. It should also have a "glow", but back then that would have lagged.*  
 Aside from the "49 New Messages" in white, this is all done in one line.  
-Dialogue: 0,0:08:08.63,0:08:08.67,mail,Caption,0000,0000,0000,,{\blur0.8\c&HBD8B5F&\pos(126,186)}Subject             Thanks!\N\N\N\NSubject             This is Chihaya\N\N\N\NSubject
+    Dialogue: 0,0:08:08.63,0:08:08.67,mail,Caption,0000,0000,0000,,{\blur0.8\c&HBD8B5F&\pos(126,186)}Subject             Thanks!\N\N\N\NSubject             This is Chihaya\N\N\N\NSubject
              It's getting warmer\N\N\N\NSubject             It's starting to rain\N\N\N\NSubject             Rain was leaking into our clubroom \N\N\N\NSubject             This is our 
 clubroom. \N\N\N\NSubject             I got in trouble with Dr. Harada \N\N\N\NSubject             How do I cut down on faults? \N\N\N\NSubject             This is Chihaya \N\N\N\N
 Subject             Karuta players are... \N\N\N\NSubject             About hakama \N\N\N\NSubject             Guess what happened today \N\N\N\NSubject             Notice for the 
 \N\N\N\NTokyo regional tournament  
-You can see there are 4 line breaks between the text lines (\N\N\N\N) so that I don't have to make 6+ separate script lines to typeset.  
+You can see there are 4 line breaks between the text lines (`\N\N\N\N`) so that I don't have to make 6+ separate script lines to typeset.  
 Choose font size that will make the lines fit in between the japanese lines. When you have the font size, make spaces between the Subject and the rest of each line.  
-You could typeset each line separately but... the whole thing was scrolling up in a non-linear fashion. That also means you can't use \move.  
-So I did this frame by frame, always changing just the \pos tag (you may notice the whole line has more text than you see on the screen - this text scrolls up in the following frames).  
+You could typeset each line separately but... the whole thing was scrolling up in a non-linear fashion. That also means you can't use `\move`.  
+So I did this frame by frame, always changing just the `\pos` tag (you may notice the whole line has more text than you see on the screen - this text scrolls up in the following frames).  
 It was about 20 frames so I had 20 lines in the script. If you typeset each line of text separately, you'd have more than 10 times as many lines in the script.  
 A 20-frame sign is usually pretty pointless to typeset, but the way I did this wasn't really difficult and didn't take much time so I did it anyway.
 
@@ -264,7 +264,7 @@ A 20-frame sign is usually pretty pointless to typeset, but the way I did this w
 
 This was not bad a few years ago but is pretty bad now. If you can't match the colors precisely, you suck.  
 The Japanese is not black and white, so use the eyedropper tool to get it right.  
-You can easily make this so natural that it won't even look like it was typeset. You could also use \fscx110 or so for a better match. And it's missing blur. 
+You can easily make this so natural that it won't even look like it was typeset. You could also use `\fscx110` or so for a better match. And it's missing blur. 
 
 ![](http://unanimated.github.io/ts/hor-map2.jpg)
 
@@ -277,7 +277,7 @@ All that would be passable for a beginner if it wasn't for one obvious problem -
 
 Here for reference is my own typesetting. You can see the blur makes it blend in beautifully, though the slant helps a lot as well, and the font is much better than the Arial-ish thing above.  
 *2015 Note: It needs "glow".*  
-As a sidenote, see the hand moving "over" the Guard Ships sign? That can be done with the \clip tag. More on that later.
+As a sidenote, see the hand moving "over" the Guard Ships sign? That can be done with the `\clip` tag. More on that later.
 
 
 A simple typeset: 
@@ -290,11 +290,11 @@ A simple typeset:
 3. Matching border size.
 4. Two layers for blur. 
 
-That should cover the basics. Just a few more notes. Sometimes instead of blur you can use \be - blur edges. With value 1 they're pretty much the same but with higher values you'll see the difference.  
-Other tags you can use to override the style are \fscx, \fscy, \fsp... again, you should know all these from the link mentioned at the top.  
-I didn't explain \pos because it's so basic that if you can't figure it out on your own, you're hopeless.  
-\an can be useful for signs with a line break - \N. Type something short, then \N, then something long, like "This is \N a meaningless test sentence."  
-Use \pos to place it somewhere on the screen. Then add \an9 or \an1 to see how the text changes alignment while using \pos.
+That should cover the basics. Just a few more notes. Sometimes instead of blur you can use `\be` - blur edges. With value 1 they're pretty much the same but with higher values you'll see the difference.  
+Other tags you can use to override the style are `\fscx`, `\fscy`, `\fsp`... again, you should know all these from the link mentioned at the top.  
+I didn't explain `\pos` because it's so basic that if you can't figure it out on your own, you're hopeless.  
+`\an` can be useful for signs with a line break - `\N`. Type something short, then `\N`, then something long, like "This is `\N` a meaningless test sentence."  
+Use `\pos` to place it somewhere on the screen. Then add `\an9` or `\an1` to see how the text changes alignment while using `\pos`.
 
 One last note about changing margins. Let's use this screenshot:
 
@@ -302,6 +302,6 @@ One last note about changing margins. Let's use this screenshot:
 
 Numbers 5, 6 and 7 are left/right/vertical margin.  
 Change those numbers to change the margin. The values don't add up, they override the defaults.  
-It's only meaningful when you're NOT using the \pos tag, mostly for default dialogue.  
+It's only meaningful when you're NOT using the `\pos` tag, mostly for default dialogue.  
 You can use this if you need to move the subs to avoid overlapping with something else.  
 For example changing right margin to 500 will move them to the left, changing vertical to 100 will move them up etc.
