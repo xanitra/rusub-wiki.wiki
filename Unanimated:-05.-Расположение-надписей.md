@@ -17,7 +17,7 @@
 Это прекрасно подходит для кандзи. Другим языкам же, наоборот, почти никогда не подходит.  
 Так что не надо вот так поворачивать надпись в попытках повторить ориентацию японской надписи. Выглядит не очень, да и читать сложно.  
 
-Вы может быть захотите сделать так: M\No\Nt\Ni\Nv\Na\Nt\Ni\No\Nn. Другими словами написать текст сверху вниз не поворачивая надпись. Ну... можете попробовать.  
+Вы может быть захотите сделать так: `M\No\Nt\Ni\Nv\Na\Nt\Ni\No\Nn`. Другими словами написать текст сверху вниз не поворачивая надпись. Ну... можете попробовать.  
 Во-первых, обычно между буквами у вас будут гигантские пропуски. Даже если вы найдете шрифт, у которого нормальный межбуквенный интервал или сделаете каждую букву отдельно, то вы столкнетесь с другой проблемой. В отличии от английских (и русских) букв у кандзи почти всегда одинаковая ширина.  
 Разница в ширине между M и i (или Ш и г) может быть в районе 500-1000%, в зависимости от шрифта.
 
@@ -93,10 +93,10 @@ Here's one where it will be simple enough:
 You'll be creating 2 layers. One will just draw a blue rectangle over the kanji.
 The other will put the English text over it.  
 Normally I make the actual sign first. Then I duplicate it and delete content.
-Then paste this instead: {\p1}m 0 0 l 100 0 100 100 0 100{\p0}  
+Then paste this instead: `{\p1}m 0 0 l 100 0 100 100 0 100{\p0}` 
 That's a basic square in drawing mode. Nuke border/shadow if present.  
-Expand it using the scaling tool (\fscx\fscy) to the size needed to cover the kanji.
-Add \blur1 to make the edges softer to prevent them from being noticeable.  
+Expand it using the scaling tool (`\fscx\fscy`) to the size needed to cover the kanji.
+Add `\blur1` to make the edges softer to prevent them from being noticeable.  
 Match the blue color and adjust layers so that text is on top of the rectangle.
 The result will look like this:
 
