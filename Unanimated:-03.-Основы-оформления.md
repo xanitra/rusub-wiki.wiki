@@ -45,12 +45,15 @@ They refer to the currently visible frame, in relation to the start/end time of 
 So this frame is 898ms after the start of your sign and 4102ms before the end of it. If this is where the fade in ends, you need about 900ms fade in.  
 No need to be too precise, one frame is about 40ms, so 10ms more or less won't make a difference. You will then have `\fad(900,0)`.  
 If there's lead out too, you do the same but use the second number.  
-* 2015 Note: [Apply fade](http://unanimated.github.io/ts/apply_fade.lua) makes it much easier.*
+
+> 2015 Note: [Apply fade](http://unanimated.github.io/ts/apply_fade.lua) makes it much easier.
 
 ![](http://unanimated.github.io/ts/chihatitle.jpg)
 
-Another example of a title. This one uses `\blur10` (for the border). Be aware that using this much blur may cause lag, so only use it on simple static signs.  
-*2015 Note: That was 2011. `\blur10` shouldn't be a problem anymore.* 
+Another example of a title. This one uses `\blur10` (for the border). Be aware that using this much blur may cause lag, so only use it on simple static signs.
+  
+> 2015 Note: That was 2011. `\blur10` shouldn't be a problem anymore.
+
 Notice the positioning, too. The top of the typesets is aligned with the top of the japanese sign.  
 Don't just throw the signs somewhere randomly, try to align them with something. Also for episode titles and such, try to keep the same positioning in following episodes.
 
@@ -119,9 +122,9 @@ Don't swarm the script with `\blur0.3` when you can see it's not doing anything.
 
 Here you can see 3 modes of using blur:
 
-1. The "Mer" part. Completely wrong, because it's only 1 layer and the body is not blurred.
-2. The "maid" part. Also wrong. It's two layers, but the primary color of the bottom layer is the same as the top layer.
-3. The "Meal" part. This is correct. You can see it looks like the japanese sign. 
+1.   The "Mer" part. Completely wrong, because it's only 1 layer and the body is not blurred.
+2.   The "maid" part. Also wrong. It's two layers, but the primary color of the bottom layer is the same as the top layer.
+3.   The "Meal" part. This is correct. You can see it looks like the japanese sign. 
 
 ![](http://unanimated.github.io/ts/muromiblur.png)
 
@@ -148,8 +151,9 @@ Top is sorted by time:
 Bottom is not sorted by time. You can see the border on the default style is screwed up.  
 This and worse things happen when you don't sort the sript by time.  
 Of course you don't need that when working, and it's more convenient to have different sorting while working,  
-but always sort the final script you're putting in a release.  
-*2015 Note: This is not an issue anymore.*
+but always sort the final script you're putting in a release.
+  
+> 2015 Note: This is not an issue anymore.
 
 Back to the basics... 
 
@@ -196,7 +200,9 @@ here the kanji is actually pretty simple and orderly. The handwriting looks too 
 ![](http://unanimated.github.io/ts/hor-end1.jpg)
 
 Next episode title. Pretty simple - get the sizes right, choose a reasonable alignment, get the border color right and use blur.  
-*2015 Note: The inner part is actually lacking blur. (I sucked in 2012.) See section on Layers.*  
+
+> 2015 Note: The inner part is actually lacking blur. (I sucked in 2012.) See section on Layers. 
+
 You can see it's pretty easy to match the original, so I don't want to see things like this: 
 
 ![](http://unanimated.github.io/ts/hor-end2.jpg)
@@ -207,7 +213,9 @@ Using thin outline without blur = nope. Using thick sans serif font = nope. Vert
 
 Here's something more interesting. In case it wasn't clear, the smaller circles with To Ra Do Ra are typeset.
 So what you need is letters **and** circles. The easiest way to make circles is to use a font with symbols, like wingdings. Find out which letter is a circle and use that.  
-*2015 Note: Please no. Use vector drawings. [Masquerade](http://unanimated.github.io/ts/masquerade.lua) makes circles and other shapes really easy to use.*  
+
+> 2015 Note: Please no. Use vector drawings. [Masquerade](http://unanimated.github.io/ts/masquerade.lua) makes circles and other shapes really easy to use.
+
 Then find a font that has round edges and isn't too thick. Mine was actually too thin but i solved it by adding some outline in the same color as the primary - white.  
 It was also narrow so i used something like `\fscx120`. All of this can be set in the style so no tags needed.
 To get the letters exactly in the middle of the circles, i used `\an5` - align to center. That way you can use the same `\pos` coordinates for both the circle and letters and you know it's right in the center.  
@@ -244,9 +252,19 @@ White font, thick dark red border, no reason to fail on this. Clearly here you n
 
 Sometimes you have a bit more to typeset than one line.  
 Here you need a simple sans serif font. I used this one not because it was the best but because I was already using it in the episode and it was good enough.  
-*2015 Note: It should be at least bold/thicker, and the colour is wrong. It should also have a "glow", but back then that would have lagged.*  
-Aside from the "49 New Messages" in white, this is all done in one line.  
-    Dialogue: 0,0:08:08.63,0:08:08.67,mail,Caption,0000,0000,0000,,{\blur0.8\c&HBD8B5F&\pos(126,186)}Subject             Thanks!\N\N\N\NSubject             This is Chihaya\N\N\N\NSubject             It's getting warmer\N\N\N\NSubject             It's starting to rain\N\N\N\NSubject             Rain was leaking into our clubroom \N\N\N\NSubject             This is our clubroom. \N\N\N\NSubject             I got in trouble with Dr. Harada \N\N\N\NSubject             How do I cut down on faults? \N\N\N\NSubject             This is Chihaya \N\N\N\NSubject             Karuta players are... \N\N\N\NSubject             About hakama \N\N\N\NSubject             Guess what happened today \N\N\N\NSubject             Notice for the  \N\N\N\NTokyo regional tournament  
+
+> 2015 Note: It should be at least bold/thicker, and the colour is wrong. It should also have a "glow", but back then that would have lagged.  
+
+Aside from the "49 New Messages" in white, this is all done in one line.
+````  
+Dialogue: 0,0:08:08.63,0:08:08.67,mail,Caption,0000,0000,0000,,{\blur0.8\c&HBD8B5F&\pos(126,186)}Subject             Thanks!
+\N\N\N\NSubject             This is Chihaya\N\N\N\NSubject             It's getting warmer\N\N\N\NSubject             It's 
+starting to rain\N\N\N\NSubject             Rain was leaking into our clubroom \N\N\N\NSubject             This is our 
+clubroom. \N\N\N\NSubject             I got in trouble with Dr. Harada \N\N\N\NSubject             How do I cut down on 
+faults? \N\N\N\NSubject             This is Chihaya \N\N\N\NSubject             Karuta players are... \N\N\N\N
+Subject             About hakama \N\N\N\NSubject             Guess what happened today \N\N\N\NSubject             Notice 
+for the \N\N\N\NTokyo regional tournament
+````
 You can see there are 4 line breaks between the text lines (`\N\N\N\N`) so that I don't have to make 6+ separate script lines to typeset.  
 Choose font size that will make the lines fit in between the japanese lines. When you have the font size, make spaces between the Subject and the rest of each line.  
 You could typeset each line separately but... the whole thing was scrolling up in a non-linear fashion. That also means you can't use `\move`.  
@@ -272,7 +290,9 @@ All that would be passable for a beginner if it wasn't for one obvious problem -
 ![](http://unanimated.github.io/ts/hor-map1.jpg)
 
 Here for reference is my own typesetting. You can see the blur makes it blend in beautifully, though the slant helps a lot as well, and the font is much better than the Arial-ish thing above.  
-*2015 Note: It needs "glow".*  
+
+> 2015 Note: It needs "glow".  
+
 As a sidenote, see the hand moving "over" the Guard Ships sign? That can be done with the `\clip` tag. More on that later.
 
 
@@ -280,11 +300,11 @@ A simple typeset:
 
 ![](http://unanimated.github.io/ts/kyushu.png)
 
-1. Matching font with roughly matching thickness of letters.
+1.   Matching font with roughly matching thickness of letters.
 [as the English is usually longer, you may need a lot more letters than the jp, so you can't always match the thickness.]
-2. Matching colors.
-3. Matching border size.
-4. Two layers for blur. 
+2.   Matching colors.
+3.   Matching border size.
+4.   Two layers for blur. 
 
 That should cover the basics. Just a few more notes. Sometimes instead of blur you can use `\be` - blur edges. With value 1 they're pretty much the same but with higher values you'll see the difference.  
 Other tags you can use to override the style are `\fscx`, `\fscy`, `\fsp`... again, you should know all these from the link mentioned at the top.  
