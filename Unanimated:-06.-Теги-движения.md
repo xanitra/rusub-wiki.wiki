@@ -25,10 +25,13 @@ If you're using the whole duration, then I suggest you remove those last 2 numbe
 since they tend to make the fish 'slow down' at the last frame. It may throw the positioning off a bit, so you'll correct it by typing,
 because if you use the tool again, it will add those numbers again, and you'd be chasing your tail like... a fish? (or whatever animal does that, I dunno)
 [As far as I can tell those last 2 numbers don't seem to cause any such issues in Aegisub 3.0. I got used to leaving them in and everything works fine.]
-2015 Note: Actually things will be wrong if you nuke them. (It's a bit complicated, but the sign on the first frame isn't really at "0".)
+
+>2015 Note: Actually things will be wrong if you nuke them. (It's a bit complicated, but the sign on the first frame isn't really at "0".)
+
 If the movement doesn't cover the whole duration of the sign, then whatever frame you click the square on sets the start time, 
 and whatever frame you click the circle on sets the end time. Again you can adjust that by typing if needed.
-2015 Note: In later versions, clicking isn't enough. You have to actually move it.
+
+> 2015 Note: In later versions, clicking isn't enough. You have to actually move it.
 
 Speaking of Aegisub 3.0, here's a trick for making the movement precise [doesn't work in 2.1.9]:
 First place the sign next to something that makes it easy to define the position precisely. For example make the fish's nose touch a corner of a letter.
@@ -51,9 +54,9 @@ OK, so... that was the easy part.
 The trouble comes when the movement is not constant and linear. If that happens, you have several options.
 
 1.   Quit fansubbing.
-2.   \an8
+2.   `\an8`
 3.   Ignore the inconsistencies and use linear movement even if it doesn't match.
-4.   Use \move but split it into several phases to decrease the inconsistencies to minimum.
+4.   Use `\move` but split it into several phases to decrease the inconsistencies to minimum.
 5.   Do it right, ie. frame by frame, either using a tracking software or by hand.
 
 ad 1. Good Bye
@@ -70,19 +73,21 @@ and time them (in seconds) 00-01, 01-02, etc. In reality you will need like 2-3 
 Then you just use linear movement for each line, the next line always starting where the previous ended (or a little bit farther).
 
 You'll get something like this:
+```
 Dialogue: 0,0:17:15.94,0:17:16.44,Default,,0000,0000,0000,,{\move(238,315,373,315)}text
 Dialogue: 0,0:17:16.44,0:17:17.05,Default,,0000,0000,0000,,{\move(377,315,465,315)}text
 Dialogue: 0,0:17:17.05,0:17:17.61,Default,,0000,0000,0000,,{\move(467,315,508,315)}text
 Dialogue: 0,0:17:17.61,0:17:18.16,Default,,0000,0000,0000,,{\move(511,315,542,315)}text
 Dialogue: 0,0:17:18.16,0:17:18.68,Default,,0000,0000,0000,,{\move(544,315,552,315)}text
-[Note: It's 2013. We don't do this shit anymore. Use mocha.]
+```
+> [Note: It's 2013. We don't do this shit anymore. Use mocha.]
 
 ad 5a - using tracking software. We use this thing called Mocha, and we now have a guide for using it here.
 At this point this is pretty much a must.
 
 ad 5b - by hand. This should rarely be needed, but there are times when mocha fails.
-Instead of splitting into just several segments and using \move, you'll split it into as many segments as there are frames for the sign,
-and you'll be changing the \pos coordinates for each frame. As the japanese save on animation, often 2-3 consecutive frames are the same,
+Instead of splitting into just several segments and using `\move`, you'll split it into as many segments as there are frames for the sign,
+and you'll be changing the `\pos` coordinates for each frame. As the japanese save on animation, often 2-3 consecutive frames are the same,
 so sometimes you can have 2-3 frames per line instead of 1. If it's 2-3, then you'll need regular frame timing, if it's each frame,
 you can time the 1st line to 1 frame, right click on the line and select "Duplicate and shift by 1 frame" [or Ctrl+D].
 This way you'll be getting consecutive frames, each timed to 1 frame, which is exactly what you need.
@@ -90,7 +95,7 @@ This way you'll be getting consecutive frames, each timed to 1 frame, which is e
 After that you go through all the frames and adjust position with the Drag tool.
 
 The interesting thing is that while this method produces the best results, it's not even difficult. Pretty much all you need to be able to do
-is time the lines and set \pos, which is really the very basics. The problem is that it's quite time consuming and somewhat tedious.
+is time the lines and set `\pos`, which is really the very basics. The problem is that it's quite time consuming and somewhat tedious.
 
 
 One more thing to cover is signs that rotate, expand etc. You could still do this frame by frame, but usually there's a better option.
