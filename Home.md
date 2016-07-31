@@ -1,4 +1,7 @@
-Добро пожаловать на вики-проект для русаберов! Примерный план работ можно увидеть [в этой гуглотаблице](https://docs.google.com/spreadsheets/d/1eZgEa4E6zekr8mwGAWIG47LETyLTpJMNfDeN9UZuBw8/edit?usp=sharing).
+Добро пожаловать на вики-проект для русаберов!
+
+Примерный план работ можно увидеть [в этой гуглотаблице](https://docs.google.com/spreadsheets/d/1eZgEa4E6zekr8mwGAWIG47LETyLTpJMNfDeN9UZuBw8/edit?usp=sharing).  
+Также вы всегда можете подписаться на наш [новостной твиттер](https://twitter.com/RusubWiki).
 
 *   [Полезные ссылки](./Полезные-ссылки) WIP
 
