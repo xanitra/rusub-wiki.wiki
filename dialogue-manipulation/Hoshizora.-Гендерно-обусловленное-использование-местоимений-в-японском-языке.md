@@ -17,7 +17,14 @@
 
 Таблица 1 – Использование личных местоимений в мужской и женской речи на разных уровнях вежливости
 
-*__тут будет таблица__*
+| Уровень вежливости | Вежливый            | Формальный | Неформальный                                   | Грубый неформальный            |
+|:------------------:|:-------------------:|:----------:|:----------------------------------------------:|:--------------------------------:|
+| 1 лицо (муж.)      | watakushi           | watashi    | boku                                           | ore                            |
+| 1 лицо (жен.)      | watakushi, atakushi | watashi    | watashi, atashi                                | —                |
+| 2 лицо (муж.)      | otaku               | anata      | kimi                                           | omae, temee, kisama            |
+| 2 лицо (жен.)      | otaku               | anata      | anata, anta, kimi                              |  kimi, anta, omae\*             |
+| 3 лицо (муж.)      | anokata             | anohito    | kare (он), kanojo (она), koitsu, soitsu, aitsu |  koitsu, soitsu, aitsu, yatsu   |
+| 3 лицо (жен.)      | anokata             | anohito    | kare (он), kanojo (она), koitsu, soitsu, aitsu | koitsu, soitsu, aitsu, yatsu\* |
 
 Употребление местоимений, отмеченных \*, ограничено.
 
