@@ -1,5 +1,7 @@
 # ГЕНДЕРНО-ОБУСЛОВЛЕННОЕ ИСПОЛЬЗОВАНИЕ МЕСТОИМЕНИЙ В ЯПОНСКОМ ЯЗЫКЕ
 
+**Тихоненко М.В.**
+
 *В статье описаны особенности употребления личных местоимений японского языка в зависимости от пола говорящего. На материале анимационных сериалов произведён анализ примеров употребления личных местоимений, на основе которого составлена статистика. В статье делается вывод о том, что гендерные различия на уровне личных местоимений выражаются последовательно и являются ярким выразительным средством.*
 
 *The article describes gender-related aspects of using personal pronouns in the Japanese language. Texts from Japanese animation series containing personal pronouns were analyzed and the analysis provided statistical counts of personal pronoun usage. We conclude that the level of personal pronouns contains consequent manifestations of gender differences, which are important expressive means.*
