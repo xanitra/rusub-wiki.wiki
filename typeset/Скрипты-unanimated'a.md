@@ -5,9 +5,9 @@ Detailed descriptions are usually at the top of the script. For the GUI ones, th
 
 You can report problems/errors in #irrational-typesetting-wizardry@irc.rizon.net
 
-*    [List of (almost) all functions here]()
-*    [Updates / changelog here]()
-*    [Manuals for all reanimated scripts]()
+*    [List of (almost) all functions here](https://unanimated.github.io/ts/scripts-functions-list.htm)
+*    [Updates / changelog here](https://unanimated.github.io/ts/script-updates.htm)
+*    [Manuals for all reanimated scripts](https://unanimated.github.io/ts/scripts-manuals.htm)
 
 
 ## Cycle" type scripts:
