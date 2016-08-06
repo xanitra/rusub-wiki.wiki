@@ -1,69 +1,69 @@
 [{Оригинал}](https://unanimated.github.io/ts/scripts-functions-list.htm)
 # Функции [скриптов unanimated'а](./Скрипты-unanimated'а) или «А есть скрипт, который...»
 
-(All scripts include detailed descriptions.)
+Во всех скриптах есть подробное описание.
 
 ## HYDRA
 
-*   add any tags
-*   add inline tags
-*   apply tags to sections of text
-*   add transforms (new transforms, add to existing transforms)
+*   вставляет теги
+*   вставляет теги посреди текста
+*   применяет теги к части текста
+*   добавляет трасформации (создает новые или расширяет существующие)
 *   relative transforms (transform by, rather than transform to)
-*   copy `\fscx` value to `\fscy` and vice versa
-*   move inline colour tags to the start (when you use the eyedropper tool but cursor isn't at the start of the editbox)
-*   convert between `\clip` and `\iclip`
-*   clean up tags / remove garbage / round numbers
-*   sort tags in set order (user defined)
+*   копирует значение из `\fscx` в `\fscy` и наоборот
+*   переносит теги цвета в начало строки (полезно, когда вы задаете цвет через пипетку, а курсор в это время находится посреди текста)
+*   конвертирует `\clip` в `\iclip` и обратно
+*   удаляет теги, избавляется от мусора, округляет числа
+*   сортирует теги в заданном вами порядке
 *   clean up and sort transforms (join ones without timecodes, put all at the end of the tag block)
 *   transform between two sets of tags back and forth (back and forth transform)
-*   select overlaps
-*   convert `\clip` to drawing
-*   convert drawing to `\clip`
+*   выбирает накладывающиеся строки
+*   конвертирует `\clip` в рисование
+*   конвертирует рисование в `\clip`
 *   create a checkerboard pattern `\clip`
 *   create a 3D effect from a shadow (needs `\xshad\yshad`, creates layers to make a transition from the base to the shadow)
-*   split line in (2 or) 3 parts based on given timecodes/durations
+*   делит строки на 2 или 3 части на заданные промежутки времени или по тайм-кодам
 
-## Hyperdimensional Relocator - Repositioning Field
+## Hyperdimensional Relocator — Repositioning Field
 
-*   align signs along the same `x` or `y` coordinate
+*   выравнивает знаки по конкретной координате `X` или `Y`
 *   mirrored image / duplicate across the screen
-*   calculate `\fax` from `\org`
+*   вычисляет `\fax` из `\org`
 *   calculate `\fax` from `\clip`, including different values on each end + gradient in between
 *   calculate `\frz` from `\clip`, including averaging between two lines
 *   shake / randomize position (+rotation)
-*   create a shadow layer instead of `\shad`
+*   заменяет `\shad` на отдельный слой с тенью
 
-## Hyperdimensional Relocator - Soul Bilocator
+## Hyperdimensional Relocator — Soul Bilocator
 
-*   create 1 line with `\move` from 2 static lines with `\pos`, including creating transforms (transmove)
-*   fix `\move` coordinates so that sign moves in a straight line (horizontal, vertical)
-*   make lines with `\pos` move the same as a reference line with `\move` (multimove)
-*   reverse `\move`
-*   change starting coordinates of `\move` by a given amount (shiftstart)
-*   change ending coordinates of `\move` by a given amount (shiftmove)
-*   set target coordinates for `\move` (move to)
-*   create a `\clip` transform that follows `\move` (move clip)
+*   генерирует строку с `\move` на основе двух строк с `\pos`, добавляя динамическую трансформацию там, где это нужно (transmove)
+*   корректирует координаты точек `\move` так, чтобы надпись двигалась строго вертикально или горизонтально
+*   заменяет в выбранных строках `\pos` на `\move` так, чтобы они двигались по образцу строки с `\move` (multimove)
+*   «разворачивает» `\move`
+*   сдвигает координаты начальной точки `\move` на заданное значение (shiftstart)
+*   сдвигает координаты конечной точки `\move` на заданное значение (shiftmove)
+*   задает координаты конечной точки `\move` (move to)
+*   добавляет трансформацию `\clip`, чтобы он двигался вслед за `\move` (move clip)
 *   randomize `\move`, either in the same direction but different distance, or within a given radius of the start/end points
 
-## Hyperdimensional Relocator - Morphing Grounds
+## Hyperdimensional Relocator — Morphing Grounds
 
-*   round values for `\pos`, `\move`, `\org`, `\clip`, `\masks`
-*   split/chop a line into fbf (frame by frame) segments, changing `\move` to `\pos` and transforms to single tags (line2fbf)
-*   join fbf lines by a given number, like join each 3 lines into 1
-*   nuke timecodes in `\move` (killmovetimes)
+*   округляет значения `\pos`, `\move`, `\org`, `\clip`, masks
+*   «нарезает» строку по кадрам, разделяя `\move` на отдельные `\pos` и разбивая трансформации на теги с промежуточными значениями (line2fbf)
+*   соединяет вместе покадровые строки (например, три в одну)
+*   удаляет тайм-коды из `\move` (killmovetimes)
 *   set timecodes in `\move` to first/last frame of the line (fullmovetimes)
 *   set timecodes for a transform to first/last frame of the line (fulltranstimes)
-*   shift a vectorial `\clip` based off `\pos` tags for fbf lines (move v. clip)
+*   сдвигает векторный `\clip`, основываясь на изменении значений `\pos` в покадровых строках (move v. clip)
 *   set `\org` tag with current `\pos` coordinates (set origin)
 *   calculate origin point (`\org`) from a `\clip` matching a tetragon on screen (calculate origin)
-*   calculate/create a `\clip` transform (transform clip)
-*   set a `\frz` tag with predefined values like `30`, `45`, `60`, `90`, etc (FReeZe)
-*   change rotation by 180 degrees for `\frz` (rotate 180)
-*   change rotation by 180 degrees for `\frx` (flip hor.)
-*   change rotation by 180 degrees for `\fry` (flip vert.)
+*   рассчитывает или вставляет трансформацию `\clip` (transform clip)
+*   добавляет `\frz`, значения которого предварительно заданы: `30`, `45`, `60`, `90`, и т.д. (FReeZe)
+*   изменяет значение `\frz` на 180 (rotate 180)
+*   изменяет значение `\frx` на 180 (flip hor.)
+*   изменяет значение `\fry` на 180 (flip vert.)
 *   change `\frz` to negative number with the same result, like `350` -> `-10`, to help with transforms (negative rot)
-*   convert between rectangular and vectorial `\clip`s
+*   конвертирует обычный `\clip` в векторный и наоборот
 *   set position in the middle of a rectangual `\clip` (find centre)
 *   resize masks in x/y direction (extend mask)
 *   resize/reshape masks by multiplying values (expand mask)
@@ -73,18 +73,18 @@
 *   make vertical text by adding linebreaks between letters (letterbreak)
 *   add linebreaks between words (wordbreak)
 
-## Hyperdimensional Relocator - Cloning Laboratory
+## Hyperdimensional Relocator — Cloning Laboratory
 
-*   copy `\pos`, `\move`, `\org`, `\clip` tags from one line to others
+*   копирует `\pos`, `\move`, `\org`, `\clip` из одной строки в другую
 *   this includes stacking/combining clips in various ways
 
-## Hyperdimensional Relocator - Teleportation
+## Hyperdimensional Relocator — Teleportation
 
-*   shift `\pos`, `\move`, `\org`, `\clip`, mask by a given amount
+*   сдвигает `\pos`, `\move`, `\org`, `\clip` и маски на заданную величину
 *   'mod' can shift by an additional amount for each new line
 
 
-## Colorize (everything selectable for \c, \2c, \3c, \4c)
+## Colorize (everything selectable for `\c`, `\2c`, `\3c`, `\4c`)
 
 *   alternate between 2-5 colours letter by letter / word by word
 *   shift colours by a letter / word
@@ -101,42 +101,42 @@
 *   `\blur` for signs with a border
 *   create another layer with glow
 *   create double border
-*   raise layer for multiple lines
+*   переносит на слой выше сразу несколько строк
 
 
 ## Script Cleanup
 
-*   delete comments
-*   delete tags
-*   delete commented or empty lines
-*   clear actor / effect field
-*   raise dialogue layer by 5
-*   clean up tags / remove garbage / round numbers
-*   delete specific tags or groups of related tags (colours, alphas, rotations...)
-*   remove linebreaks
+*   удаляет комментарии
+*   удаляет теги
+*   удаляет закомментированные или пустые строки
+*   очищает поля «Актер» и «Эффект»
+*   поднимает диалоги на 5 слой
+*   убирает комментарии и прочие ненужные вещи из выбранных строк, а также округляет значения
+*   удаляет определнные теги или категории тегов (например, цвета, прозрачность или повороты)
+*   убирает переносы строк
 
 
 ## Recalculator
 
-*   multiply values of tags
-*   add to or subtract from values of tags
-*   resize `\clip`s / drawings
-*   shift karaoke (by changing value for the first `\k` tag in line)
+*   умножает значения тегов
+*   добавляет или отнимает заданную величину от значений тегов
+*   масштабирует `\clip`ы и рисование
+*   сдвигает караоке по времени (меняя значение при первом `\k`)
 
 
 ## Selectricks
 
 *   select or sort lines by text, actor, effect, visible text, layer duration, word count, character count, cps, `\blur`, margins
-*   reverse order of selection
-*   sort by width of text (in pixels)
-*   move the last line in a selection to the top of selection and vice versa
-*   select lines with the same text as the current one
-*   move selection up or down
+*   меняет направление выделения
+*   сортирует по ширине текста в пикселях
+*   перемещает последнюю строку выделения в начало выделения, и наоборот
+*   выбирает строки с таким же текстом
+*   сдвигает выделение
 
 
 ## Multi-line Editor
 
-*   edit multiple lines at once (text, style, actor, effect)
+*   редактирует несколько строк одновременно (текст, стиль, поля «актер», «эффект»)
 *   replace function for selected lines, including regexp
 *   check duration, character count, and cps of a line
 *   count characters / words in a selection
@@ -282,7 +282,7 @@
 *   change `\r[style]` to tags with the `[style]'s` properties
 
 
-## Encode - Hardsub
+## Encode — Hardsub
 
 *   encode a clip for mocha
 *   hardsub a clip or whole video using one or two subtitle files
