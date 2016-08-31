@@ -3,7 +3,7 @@
 
 Подробное описание как правило дается в начале скрипта. Для скриптов с интерфейсом скриншота должно быть достаточно.
 
-Написать о проблеме или ошибке можно сюда: #irrational-typesetting-wizardry@irc.rizon.net
+Написать о проблеме или ошибке можно сюда: `#irrational-typesetting-wizardry@irc.rizon.net`
 
 *    [Список функций](https://unanimated.github.io/ts/scripts-functions-list.htm)
 *    [Обновления / список изменений](https://unanimated.github.io/ts/script-updates.htm)
